@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-bar">
+       
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fa-solid fa-bars" id="open"></i>
+            </button>
+            <div id="overlay">
+                <button class="close-btn" id="closeBtn">
+                    <i class="fa-solid fa-xmark" id="close"></i>
+                </button>
+                <nav class="hamburger-menu" id="hamburgerMenu">
+                    <p>DATABASE</p>
+                    <!-- <a href="index.html">▸ Pokémon Lab</a> -->
+                    <a href="harrypotter.html">▸ Harry Potter Archive</a>
+                </nav>
+            </div>
+
+            
+        </div>
+
+        <div class="header-main">
+            <h1 class="header-title">POKÉMON LAB</h1>
+            <h2 class="header-subtitle">Research & Collection System</h2>
+            <p class="header-description">スキャンしたポケモンをカードで保存しよう!</p>
+        </div>
+    </header>
+
+    <section class="search-area">
+        <input id="inputName" type="text" placeholder="pokemon name">
+        <button id="searchBtn">スキャンする</button>
+    </section>
+    <section class="lab-panel">
+        <div class="scan-area">
+            <p>SCAN IMAGE</p>
+            <img id="pokemonImage" src="" alt="">
+        </div>
+        <div class="data-area">
+            <p id="pokemonNo">No.---</p>
+            <h2 id="pokemonName">UNKNOWN</h2>
+            <p id="pokemonType">タイプ: ---</p>
+            <p id="pokemonHeight">身長: ---</p>
+            <p id="pokemonWeight">体重: ---</p>
+            <!--身長：とかは、スキャン前に表示されるようにしておきたいからHTMLにそのまま残しておく-->
+            <button id="saveBtn">保存する</button>
+        </div>
+    </section>
+
+<section class="collection-area">
+  <h2 class="collection-title">CARD COLLECTION</h2>
+  <div id="collectionList" class="collection-list"></div>
+</section>
+</body>
+</html>
